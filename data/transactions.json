@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "state": "ok",
-  "lastAttemptAt": "2026-12-06T02:20:16.431Z",
-  "updatedAt": "2026-12-06T02:20:16.431Z",
-  "revision": "20261206T022016431Z",
+  "lastAttemptAt": "2026-12-07T02:32:45.798Z",
+  "updatedAt": "2026-12-07T02:32:45.798Z",
+  "revision": "20261207T023245798Z",
   "source": "국토교통부 아파트 매매 실거래가 상세 자료",
   "sourceUrl": "https://www.data.go.kr/data/15126468/openapi.do",
   "months": [
@@ -43,7 +43,7 @@
       }
     },
     "11140": {
-      "count": 119,
+      "count": 117,
       "months": {
         "202609": {
           "raw": 38,
@@ -52,8 +52,8 @@
           "nonSale": 0
         },
         "202610": {
-          "raw": 51,
-          "included": 51,
+          "raw": 49,
+          "included": 49,
           "canceled": 0,
           "nonSale": 0
         },
@@ -275,7 +275,7 @@
       }
     },
     "11320": {
-      "count": 598,
+      "count": 597,
       "months": {
         "202609": {
           "raw": 218,
@@ -284,8 +284,8 @@
           "nonSale": 0
         },
         "202610": {
-          "raw": 259,
-          "included": 256,
+          "raw": 258,
+          "included": 255,
           "canceled": 3,
           "nonSale": 0
         },
@@ -391,7 +391,7 @@
       }
     },
     "11440": {
-      "count": 280,
+      "count": 279,
       "months": {
         "202609": {
           "raw": 92,
@@ -400,8 +400,8 @@
           "nonSale": 0
         },
         "202610": {
-          "raw": 130,
-          "included": 126,
+          "raw": 129,
+          "included": 125,
           "canceled": 4,
           "nonSale": 0
         },
@@ -478,7 +478,7 @@
       }
     },
     "11530": {
-      "count": 589,
+      "count": 588,
       "months": {
         "202609": {
           "raw": 210,
@@ -499,8 +499,8 @@
           "nonSale": 0
         },
         "202612": {
-          "raw": 6,
-          "included": 6,
+          "raw": 5,
+          "included": 5,
           "canceled": 0,
           "nonSale": 0
         }
@@ -536,7 +536,7 @@
       }
     },
     "11560": {
-      "count": 397,
+      "count": 396,
       "months": {
         "202609": {
           "raw": 131,
@@ -545,8 +545,8 @@
           "nonSale": 0
         },
         "202610": {
-          "raw": 162,
-          "included": 158,
+          "raw": 161,
+          "included": 157,
           "canceled": 4,
           "nonSale": 0
         },
@@ -623,7 +623,7 @@
       }
     },
     "11650": {
-      "count": 328,
+      "count": 327,
       "months": {
         "202609": {
           "raw": 130,
@@ -632,8 +632,8 @@
           "nonSale": 0
         },
         "202610": {
-          "raw": 127,
-          "included": 127,
+          "raw": 126,
+          "included": 126,
           "canceled": 0,
           "nonSale": 0
         },
@@ -710,11 +710,11 @@
       }
     },
     "11740": {
-      "count": 548,
+      "count": 547,
       "months": {
         "202609": {
-          "raw": 151,
-          "included": 148,
+          "raw": 150,
+          "included": 147,
           "canceled": 3,
           "nonSale": 0
         },
