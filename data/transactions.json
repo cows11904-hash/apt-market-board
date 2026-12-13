@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "state": "ok",
-  "lastAttemptAt": "2026-12-12T11:03:24.537Z",
-  "updatedAt": "2026-12-12T11:03:24.537Z",
-  "revision": "20261212T110324537Z",
+  "lastAttemptAt": "2026-12-13T09:07:16.030Z",
+  "updatedAt": "2026-12-13T09:07:16.030Z",
+  "revision": "20261213T090716030Z",
   "source": "국토교통부 아파트 매매 실거래가 상세 자료",
   "sourceUrl": "https://www.data.go.kr/data/15126468/openapi.do",
   "months": [
@@ -478,12 +478,12 @@
       }
     },
     "11530": {
-      "count": 636,
+      "count": 635,
       "months": {
         "202609": {
           "raw": 211,
-          "included": 207,
-          "canceled": 4,
+          "included": 206,
+          "canceled": 5,
           "nonSale": 0
         },
         "202610": {
@@ -565,7 +565,7 @@
       }
     },
     "11590": {
-      "count": 271,
+      "count": 270,
       "months": {
         "202609": {
           "raw": 82,
@@ -575,8 +575,8 @@
         },
         "202610": {
           "raw": 126,
-          "included": 122,
-          "canceled": 4,
+          "included": 121,
+          "canceled": 5,
           "nonSale": 0
         },
         "202611": {
