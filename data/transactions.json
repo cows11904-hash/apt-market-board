@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "state": "ok",
-  "lastAttemptAt": "2026-12-14T09:30:52.856Z",
-  "updatedAt": "2026-12-14T09:30:52.856Z",
-  "revision": "20261214T093052856Z",
+  "lastAttemptAt": "2026-12-15T15:26:26.006Z",
+  "updatedAt": "2026-12-15T15:26:26.006Z",
+  "revision": "20261215T152626006Z",
   "source": "국토교통부 아파트 매매 실거래가 상세 자료",
   "sourceUrl": "https://www.data.go.kr/data/15126468/openapi.do",
   "months": [
@@ -14,7 +14,7 @@
   ],
   "districts": {
     "11110": {
-      "count": 81,
+      "count": 84,
       "months": {
         "202609": {
           "raw": 36,
@@ -29,21 +29,21 @@
           "nonSale": 0
         },
         "202611": {
-          "raw": 18,
-          "included": 17,
+          "raw": 20,
+          "included": 19,
           "canceled": 1,
           "nonSale": 0
         },
         "202612": {
-          "raw": 2,
-          "included": 2,
+          "raw": 3,
+          "included": 3,
           "canceled": 0,
           "nonSale": 0
         }
       }
     },
     "11140": {
-      "count": 126,
+      "count": 130,
       "months": {
         "202609": {
           "raw": 39,
@@ -58,21 +58,21 @@
           "nonSale": 0
         },
         "202611": {
-          "raw": 39,
-          "included": 37,
+          "raw": 42,
+          "included": 40,
           "canceled": 2,
           "nonSale": 0
         },
         "202612": {
-          "raw": 1,
-          "included": 1,
+          "raw": 2,
+          "included": 2,
           "canceled": 0,
           "nonSale": 0
         }
       }
     },
     "11170": {
-      "count": 145,
+      "count": 147,
       "months": {
         "202609": {
           "raw": 47,
@@ -87,21 +87,21 @@
           "nonSale": 0
         },
         "202611": {
-          "raw": 39,
-          "included": 39,
+          "raw": 40,
+          "included": 40,
           "canceled": 0,
           "nonSale": 0
         },
         "202612": {
-          "raw": 2,
-          "included": 2,
+          "raw": 3,
+          "included": 3,
           "canceled": 0,
           "nonSale": 0
         }
       }
     },
     "11200": {
-      "count": 274,
+      "count": 276,
       "months": {
         "202609": {
           "raw": 63,
@@ -116,8 +116,8 @@
           "nonSale": 0
         },
         "202611": {
-          "raw": 126,
-          "included": 126,
+          "raw": 128,
+          "included": 128,
           "canceled": 0,
           "nonSale": 0
         },
@@ -130,7 +130,7 @@
       }
     },
     "11215": {
-      "count": 139,
+      "count": 141,
       "months": {
         "202609": {
           "raw": 51,
@@ -145,8 +145,8 @@
           "nonSale": 0
         },
         "202611": {
-          "raw": 34,
-          "included": 34,
+          "raw": 36,
+          "included": 36,
           "canceled": 0,
           "nonSale": 0
         },
@@ -159,7 +159,7 @@
       }
     },
     "11230": {
-      "count": 764,
+      "count": 766,
       "months": {
         "202609": {
           "raw": 122,
@@ -174,8 +174,8 @@
           "nonSale": 0
         },
         "202611": {
-          "raw": 154,
-          "included": 151,
+          "raw": 156,
+          "included": 153,
           "canceled": 3,
           "nonSale": 0
         },
@@ -188,7 +188,7 @@
       }
     },
     "11260": {
-      "count": 420,
+      "count": 428,
       "months": {
         "202609": {
           "raw": 149,
@@ -203,21 +203,21 @@
           "nonSale": 0
         },
         "202611": {
-          "raw": 113,
-          "included": 113,
+          "raw": 114,
+          "included": 114,
           "canceled": 0,
           "nonSale": 0
         },
         "202612": {
-          "raw": 12,
-          "included": 12,
+          "raw": 19,
+          "included": 19,
           "canceled": 0,
           "nonSale": 0
         }
       }
     },
     "11290": {
-      "count": 573,
+      "count": 583,
       "months": {
         "202609": {
           "raw": 195,
@@ -232,21 +232,21 @@
           "nonSale": 0
         },
         "202611": {
-          "raw": 176,
-          "included": 176,
-          "canceled": 0,
+          "raw": 184,
+          "included": 182,
+          "canceled": 2,
           "nonSale": 0
         },
         "202612": {
-          "raw": 36,
-          "included": 36,
+          "raw": 40,
+          "included": 40,
           "canceled": 0,
           "nonSale": 0
         }
       }
     },
     "11305": {
-      "count": 289,
+      "count": 292,
       "months": {
         "202609": {
           "raw": 80,
@@ -256,26 +256,26 @@
         },
         "202610": {
           "raw": 116,
-          "included": 114,
-          "canceled": 2,
+          "included": 113,
+          "canceled": 3,
           "nonSale": 0
         },
         "202611": {
-          "raw": 89,
-          "included": 88,
-          "canceled": 1,
+          "raw": 91,
+          "included": 89,
+          "canceled": 2,
           "nonSale": 0
         },
         "202612": {
-          "raw": 9,
-          "included": 9,
+          "raw": 12,
+          "included": 12,
           "canceled": 0,
           "nonSale": 0
         }
       }
     },
     "11320": {
-      "count": 626,
+      "count": 628,
       "months": {
         "202609": {
           "raw": 221,
@@ -290,21 +290,21 @@
           "nonSale": 0
         },
         "202611": {
-          "raw": 143,
-          "included": 139,
+          "raw": 144,
+          "included": 140,
           "canceled": 4,
           "nonSale": 0
         },
         "202612": {
-          "raw": 16,
-          "included": 16,
+          "raw": 17,
+          "included": 17,
           "canceled": 0,
           "nonSale": 0
         }
       }
     },
     "11350": {
-      "count": 1357,
+      "count": 1371,
       "months": {
         "202609": {
           "raw": 436,
@@ -313,27 +313,27 @@
           "nonSale": 0
         },
         "202610": {
-          "raw": 515,
-          "included": 506,
+          "raw": 516,
+          "included": 507,
           "canceled": 9,
           "nonSale": 0
         },
         "202611": {
-          "raw": 393,
-          "included": 388,
+          "raw": 405,
+          "included": 400,
           "canceled": 5,
           "nonSale": 0
         },
         "202612": {
-          "raw": 39,
-          "included": 38,
+          "raw": 40,
+          "included": 39,
           "canceled": 1,
           "nonSale": 0
         }
       }
     },
     "11380": {
-      "count": 658,
+      "count": 677,
       "months": {
         "202609": {
           "raw": 222,
@@ -348,21 +348,21 @@
           "nonSale": 0
         },
         "202611": {
-          "raw": 192,
-          "included": 191,
+          "raw": 204,
+          "included": 203,
           "canceled": 1,
           "nonSale": 0
         },
         "202612": {
-          "raw": 28,
-          "included": 27,
+          "raw": 35,
+          "included": 34,
           "canceled": 1,
           "nonSale": 0
         }
       }
     },
     "11410": {
-      "count": 414,
+      "count": 423,
       "months": {
         "202609": {
           "raw": 110,
@@ -377,21 +377,21 @@
           "nonSale": 0
         },
         "202611": {
-          "raw": 133,
-          "included": 133,
+          "raw": 136,
+          "included": 136,
           "canceled": 0,
           "nonSale": 0
         },
         "202612": {
-          "raw": 11,
-          "included": 11,
+          "raw": 17,
+          "included": 17,
           "canceled": 0,
           "nonSale": 0
         }
       }
     },
     "11440": {
-      "count": 307,
+      "count": 308,
       "months": {
         "202609": {
           "raw": 92,
@@ -401,8 +401,8 @@
         },
         "202610": {
           "raw": 130,
-          "included": 126,
-          "canceled": 4,
+          "included": 125,
+          "canceled": 5,
           "nonSale": 0
         },
         "202611": {
@@ -412,15 +412,15 @@
           "nonSale": 0
         },
         "202612": {
-          "raw": 7,
-          "included": 7,
+          "raw": 9,
+          "included": 9,
           "canceled": 0,
           "nonSale": 0
         }
       }
     },
     "11470": {
-      "count": 391,
+      "count": 393,
       "months": {
         "202609": {
           "raw": 102,
@@ -435,8 +435,8 @@
           "nonSale": 0
         },
         "202611": {
-          "raw": 128,
-          "included": 126,
+          "raw": 130,
+          "included": 128,
           "canceled": 2,
           "nonSale": 0
         },
@@ -449,7 +449,7 @@
       }
     },
     "11500": {
-      "count": 822,
+      "count": 842,
       "months": {
         "202609": {
           "raw": 264,
@@ -464,25 +464,25 @@
           "nonSale": 0
         },
         "202611": {
-          "raw": 260,
-          "included": 253,
+          "raw": 271,
+          "included": 264,
           "canceled": 7,
           "nonSale": 0
         },
         "202612": {
-          "raw": 26,
-          "included": 26,
+          "raw": 35,
+          "included": 35,
           "canceled": 0,
           "nonSale": 0
         }
       }
     },
     "11530": {
-      "count": 635,
+      "count": 639,
       "months": {
         "202609": {
-          "raw": 211,
-          "included": 206,
+          "raw": 212,
+          "included": 207,
           "canceled": 5,
           "nonSale": 0
         },
@@ -493,21 +493,21 @@
           "nonSale": 0
         },
         "202611": {
-          "raw": 161,
-          "included": 161,
+          "raw": 163,
+          "included": 163,
           "canceled": 0,
           "nonSale": 0
         },
         "202612": {
-          "raw": 23,
-          "included": 23,
+          "raw": 24,
+          "included": 24,
           "canceled": 0,
           "nonSale": 0
         }
       }
     },
     "11545": {
-      "count": 290,
+      "count": 425,
       "months": {
         "202609": {
           "raw": 88,
@@ -522,21 +522,21 @@
           "nonSale": 0
         },
         "202611": {
-          "raw": 80,
-          "included": 79,
+          "raw": 84,
+          "included": 83,
           "canceled": 1,
           "nonSale": 0
         },
         "202612": {
-          "raw": 7,
-          "included": 7,
+          "raw": 138,
+          "included": 138,
           "canceled": 0,
           "nonSale": 0
         }
       }
     },
     "11560": {
-      "count": 427,
+      "count": 434,
       "months": {
         "202609": {
           "raw": 131,
@@ -551,21 +551,21 @@
           "nonSale": 0
         },
         "202611": {
-          "raw": 123,
-          "included": 120,
+          "raw": 125,
+          "included": 122,
           "canceled": 3,
           "nonSale": 0
         },
         "202612": {
-          "raw": 18,
-          "included": 18,
+          "raw": 23,
+          "included": 23,
           "canceled": 0,
           "nonSale": 0
         }
       }
     },
     "11590": {
-      "count": 270,
+      "count": 275,
       "months": {
         "202609": {
           "raw": 82,
@@ -580,21 +580,21 @@
           "nonSale": 0
         },
         "202611": {
-          "raw": 66,
-          "included": 65,
+          "raw": 68,
+          "included": 67,
           "canceled": 1,
           "nonSale": 0
         },
         "202612": {
-          "raw": 3,
-          "included": 3,
+          "raw": 6,
+          "included": 6,
           "canceled": 0,
           "nonSale": 0
         }
       }
     },
     "11620": {
-      "count": 407,
+      "count": 415,
       "months": {
         "202609": {
           "raw": 123,
@@ -609,21 +609,21 @@
           "nonSale": 0
         },
         "202611": {
-          "raw": 112,
-          "included": 106,
+          "raw": 113,
+          "included": 107,
           "canceled": 6,
           "nonSale": 0
         },
         "202612": {
-          "raw": 21,
-          "included": 20,
-          "canceled": 1,
+          "raw": 29,
+          "included": 27,
+          "canceled": 2,
           "nonSale": 0
         }
       }
     },
     "11650": {
-      "count": 355,
+      "count": 358,
       "months": {
         "202609": {
           "raw": 132,
@@ -638,21 +638,21 @@
           "nonSale": 0
         },
         "202611": {
-          "raw": 94,
-          "included": 93,
+          "raw": 96,
+          "included": 95,
           "canceled": 1,
           "nonSale": 0
         },
         "202612": {
-          "raw": 6,
-          "included": 6,
+          "raw": 7,
+          "included": 7,
           "canceled": 0,
           "nonSale": 0
         }
       }
     },
     "11680": {
-      "count": 447,
+      "count": 455,
       "months": {
         "202609": {
           "raw": 130,
@@ -661,15 +661,15 @@
           "nonSale": 0
         },
         "202610": {
-          "raw": 178,
+          "raw": 179,
           "included": 170,
-          "canceled": 8,
+          "canceled": 9,
           "nonSale": 0
         },
         "202611": {
-          "raw": 142,
-          "included": 136,
-          "canceled": 6,
+          "raw": 151,
+          "included": 144,
+          "canceled": 7,
           "nonSale": 0
         },
         "202612": {
@@ -681,12 +681,12 @@
       }
     },
     "11710": {
-      "count": 773,
+      "count": 774,
       "months": {
         "202609": {
           "raw": 327,
-          "included": 326,
-          "canceled": 1,
+          "included": 325,
+          "canceled": 2,
           "nonSale": 0
         },
         "202610": {
@@ -696,8 +696,8 @@
           "nonSale": 0
         },
         "202611": {
-          "raw": 180,
-          "included": 177,
+          "raw": 182,
+          "included": 179,
           "canceled": 3,
           "nonSale": 0
         },
@@ -710,7 +710,7 @@
       }
     },
     "11740": {
-      "count": 587,
+      "count": 603,
       "months": {
         "202609": {
           "raw": 152,
@@ -725,14 +725,14 @@
           "nonSale": 0
         },
         "202611": {
-          "raw": 224,
-          "included": 220,
+          "raw": 233,
+          "included": 229,
           "canceled": 4,
           "nonSale": 0
         },
         "202612": {
-          "raw": 5,
-          "included": 4,
+          "raw": 12,
+          "included": 11,
           "canceled": 1,
           "nonSale": 0
         }
